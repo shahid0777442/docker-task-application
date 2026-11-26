@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <title>Docker Task Application</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Docker Task Application</h1>
+    <p id="count">Loading…</p>
+  </header>
+  <main>
+    <form id="form">
+      <input id="title" maxlength="200" placeholder="New task" aria-label="New task" autocomplete="off" required>
+      <button type="submit">Add</button>
+    </form>
+    <p id="error" role="alert" hidden></p>
+    <ul id="list"></ul>
+    <p id="empty" hidden>No tasks yet. Add your first one above.</p>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
