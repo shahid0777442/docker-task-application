@@ -50,3 +50,7 @@ Tasks stay in the `docker-task-data` volume. To delete them: `docker volume rm d
 | PATCH | /api/tasks/<id> | Toggle done |
 | DELETE | /api/tasks/<id> | Delete task |
 | GET | /health | Health check |
+
+## Output
+
+![Docker Task Application running in a browser](screenshots/output.png)
